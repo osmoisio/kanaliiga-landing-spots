@@ -790,6 +790,70 @@ const MATCH_DATA = {
         "end_x_norm": 0.6802,
         "end_y_norm": 0.1934
       }
+    },
+    {
+      "match_id": 161,
+      "map_id": 12,
+      "map_name": "Erangel",
+      "session_name": "Day 11",
+      "match_number": 1,
+      "played_at": "2026-11-23T18:03:45.000Z",
+      "winner_team_id": 2400,
+      "winner_team_name": "OpenText",
+      "plane_path": {
+        "start_x_norm": 0.8865,
+        "start_y_norm": -0.0921,
+        "end_x_norm": 0.3308,
+        "end_y_norm": 0.4514
+      }
+    },
+    {
+      "match_id": 162,
+      "map_id": 12,
+      "map_name": "Erangel",
+      "session_name": "Day 11",
+      "match_number": 2,
+      "played_at": "2026-11-23T18:42:05.000Z",
+      "winner_team_id": 2372,
+      "winner_team_name": "Procemex",
+      "plane_path": {
+        "start_x_norm": 1.207,
+        "start_y_norm": 0.4868,
+        "end_x_norm": 0.1889,
+        "end_y_norm": 0.6147
+      }
+    },
+    {
+      "match_id": 163,
+      "map_id": 13,
+      "map_name": "Miramar",
+      "session_name": "Day 11",
+      "match_number": 3,
+      "played_at": "2026-11-23T19:22:22.000Z",
+      "winner_team_id": 2384,
+      "winner_team_name": "Hellon One",
+      "plane_path": {
+        "start_x_norm": 1.2054,
+        "start_y_norm": 0.5492,
+        "end_x_norm": 0.2473,
+        "end_y_norm": 0.719
+      }
+    },
+    {
+      "match_id": 164,
+      "map_id": 13,
+      "map_name": "Miramar",
+      "session_name": "Day 11",
+      "match_number": 4,
+      "played_at": "2026-11-23T20:02:49.000Z",
+      "winner_team_id": 2367,
+      "winner_team_name": "Elisa Outlet",
+      "plane_path": {
+        "start_x_norm": 0.7142,
+        "start_y_norm": 1.1739,
+        "end_x_norm": 0.2804,
+        "end_y_norm": 0.2741
+      }
     }
   ],
   "landings": [
@@ -35358,6 +35422,3462 @@ const MATCH_DATA = {
           "y_norm": 0.2962,
           "x_px": 2500,
           "y_px": 1138
+        }
+      ]
+    },
+    {
+      "match_id": 161,
+      "session_name": "Day 11",
+      "match_number": 1,
+      "played_at": "2026-11-23T18:03:45.000Z",
+      "map_id": 12,
+      "team_id": 2400,
+      "placement": 1,
+      "kills": 17,
+      "players_landed": 4,
+      "x_norm": 0.4292,
+      "y_norm": 0.39,
+      "x_px": 1648,
+      "y_px": 1497,
+      "players": [
+        {
+          "player_id": 11080,
+          "pubg_name": "hawktub",
+          "x_norm": 0.4358,
+          "y_norm": 0.3803,
+          "x_px": 1673,
+          "y_px": 1460
+        },
+        {
+          "player_id": 11081,
+          "pubg_name": "Sykomayn",
+          "x_norm": 0.3884,
+          "y_norm": 0.4093,
+          "x_px": 1492,
+          "y_px": 1572
+        },
+        {
+          "player_id": 11082,
+          "pubg_name": "Moenster_",
+          "x_norm": 0.4593,
+          "y_norm": 0.3745,
+          "x_px": 1764,
+          "y_px": 1438
+        },
+        {
+          "player_id": 11083,
+          "pubg_name": "FO110K",
+          "x_norm": 0.4331,
+          "y_norm": 0.3958,
+          "x_px": 1663,
+          "y_px": 1520
+        }
+      ]
+    },
+    {
+      "match_id": 161,
+      "session_name": "Day 11",
+      "match_number": 1,
+      "played_at": "2026-11-23T18:03:45.000Z",
+      "map_id": 12,
+      "team_id": 2416,
+      "placement": 2,
+      "kills": 7,
+      "players_landed": 3,
+      "x_norm": 0.2687,
+      "y_norm": 0.4758,
+      "x_px": 1032,
+      "y_px": 1827,
+      "players": [
+        {
+          "player_id": 11104,
+          "pubg_name": "finpara66",
+          "x_norm": 0.2737,
+          "y_norm": 0.4858,
+          "x_px": 1051,
+          "y_px": 1865
+        },
+        {
+          "player_id": 11105,
+          "pubg_name": "Epitus",
+          "x_norm": 0.2586,
+          "y_norm": 0.4561,
+          "x_px": 993,
+          "y_px": 1752
+        },
+        {
+          "player_id": 11106,
+          "pubg_name": "AntiReal",
+          "x_norm": 0.2739,
+          "y_norm": 0.4855,
+          "x_px": 1052,
+          "y_px": 1864
+        }
+      ]
+    },
+    {
+      "match_id": 161,
+      "session_name": "Day 11",
+      "match_number": 1,
+      "played_at": "2026-11-23T18:03:45.000Z",
+      "map_id": 12,
+      "team_id": 2394,
+      "placement": 3,
+      "kills": 8,
+      "players_landed": 4,
+      "x_norm": 0.8139,
+      "y_norm": 0.1421,
+      "x_px": 3125,
+      "y_px": 546,
+      "players": [
+        {
+          "player_id": 11076,
+          "pubg_name": "VonHu0h",
+          "x_norm": 0.8242,
+          "y_norm": 0.1158,
+          "x_px": 3165,
+          "y_px": 445
+        },
+        {
+          "player_id": 11077,
+          "pubg_name": "rippenroppen",
+          "x_norm": 0.8117,
+          "y_norm": 0.1139,
+          "x_px": 3117,
+          "y_px": 437
+        },
+        {
+          "player_id": 11078,
+          "pubg_name": "Joorppi",
+          "x_norm": 0.8148,
+          "y_norm": 0.1373,
+          "x_px": 3129,
+          "y_px": 527
+        },
+        {
+          "player_id": 11079,
+          "pubg_name": "garudi",
+          "x_norm": 0.8049,
+          "y_norm": 0.2015,
+          "x_px": 3091,
+          "y_px": 774
+        }
+      ]
+    },
+    {
+      "match_id": 161,
+      "session_name": "Day 11",
+      "match_number": 1,
+      "played_at": "2026-11-23T18:03:45.000Z",
+      "map_id": 12,
+      "team_id": 2384,
+      "placement": 4,
+      "kills": 2,
+      "players_landed": 4,
+      "x_norm": 0.5588,
+      "y_norm": 0.3746,
+      "x_px": 2146,
+      "y_px": 1439,
+      "players": [
+        {
+          "player_id": 11054,
+          "pubg_name": "bob_hans",
+          "x_norm": 0.5848,
+          "y_norm": 0.3601,
+          "x_px": 2246,
+          "y_px": 1383
+        },
+        {
+          "player_id": 11055,
+          "pubg_name": "ch33ts",
+          "x_norm": 0.5357,
+          "y_norm": 0.3802,
+          "x_px": 2057,
+          "y_px": 1460
+        },
+        {
+          "player_id": 11056,
+          "pubg_name": "InsaneAsylum",
+          "x_norm": 0.5651,
+          "y_norm": 0.3769,
+          "x_px": 2170,
+          "y_px": 1447
+        },
+        {
+          "player_id": 11057,
+          "pubg_name": "salampah",
+          "x_norm": 0.5496,
+          "y_norm": 0.3814,
+          "x_px": 2110,
+          "y_px": 1464
+        }
+      ]
+    },
+    {
+      "match_id": 161,
+      "session_name": "Day 11",
+      "match_number": 1,
+      "played_at": "2026-11-23T18:03:45.000Z",
+      "map_id": 12,
+      "team_id": 19,
+      "placement": 5,
+      "kills": 3,
+      "players_landed": 3,
+      "x_norm": 0.2507,
+      "y_norm": 0.2889,
+      "x_px": 963,
+      "y_px": 1109,
+      "players": [
+        {
+          "player_id": 11065,
+          "pubg_name": "LordNyr",
+          "x_norm": 0.2551,
+          "y_norm": 0.2899,
+          "x_px": 980,
+          "y_px": 1113
+        },
+        {
+          "player_id": 11066,
+          "pubg_name": "GYROFIN",
+          "x_norm": 0.2517,
+          "y_norm": 0.2893,
+          "x_px": 966,
+          "y_px": 1111
+        },
+        {
+          "player_id": 11067,
+          "pubg_name": "Johnny-Two-Times",
+          "x_norm": 0.2453,
+          "y_norm": 0.2875,
+          "x_px": 942,
+          "y_px": 1104
+        }
+      ]
+    },
+    {
+      "match_id": 161,
+      "session_name": "Day 11",
+      "match_number": 1,
+      "played_at": "2026-11-23T18:03:45.000Z",
+      "map_id": 12,
+      "team_id": 2381,
+      "placement": 6,
+      "kills": 6,
+      "players_landed": 4,
+      "x_norm": 0.4441,
+      "y_norm": 0.4969,
+      "x_px": 1705,
+      "y_px": 1908,
+      "players": [
+        {
+          "player_id": 11058,
+          "pubg_name": "keppikeijo",
+          "x_norm": 0.4235,
+          "y_norm": 0.4822,
+          "x_px": 1626,
+          "y_px": 1852
+        },
+        {
+          "player_id": 11059,
+          "pubg_name": "LanausKone",
+          "x_norm": 0.4398,
+          "y_norm": 0.4877,
+          "x_px": 1689,
+          "y_px": 1873
+        },
+        {
+          "player_id": 11060,
+          "pubg_name": "Hwak",
+          "x_norm": 0.4644,
+          "y_norm": 0.5143,
+          "x_px": 1783,
+          "y_px": 1975
+        },
+        {
+          "player_id": 11061,
+          "pubg_name": "LARDSHOCKER",
+          "x_norm": 0.4488,
+          "y_norm": 0.5035,
+          "x_px": 1723,
+          "y_px": 1933
+        }
+      ]
+    },
+    {
+      "match_id": 161,
+      "session_name": "Day 11",
+      "match_number": 1,
+      "played_at": "2026-11-23T18:03:45.000Z",
+      "map_id": 12,
+      "team_id": 2439,
+      "placement": 7,
+      "kills": 0,
+      "players_landed": 4,
+      "x_norm": 0.6608,
+      "y_norm": 0.2918,
+      "x_px": 2537,
+      "y_px": 1120,
+      "players": [
+        {
+          "player_id": 11107,
+          "pubg_name": "Jassi__",
+          "x_norm": 0.6684,
+          "y_norm": 0.2904,
+          "x_px": 2567,
+          "y_px": 1115
+        },
+        {
+          "player_id": 11108,
+          "pubg_name": "Maekae",
+          "x_norm": 0.6504,
+          "y_norm": 0.2724,
+          "x_px": 2497,
+          "y_px": 1046
+        },
+        {
+          "player_id": 11109,
+          "pubg_name": "Yes_Copyleft",
+          "x_norm": 0.6584,
+          "y_norm": 0.2962,
+          "x_px": 2528,
+          "y_px": 1138
+        },
+        {
+          "player_id": 11110,
+          "pubg_name": "roskakuski",
+          "x_norm": 0.6661,
+          "y_norm": 0.308,
+          "x_px": 2558,
+          "y_px": 1183
+        }
+      ]
+    },
+    {
+      "match_id": 161,
+      "session_name": "Day 11",
+      "match_number": 1,
+      "played_at": "2026-11-23T18:03:45.000Z",
+      "map_id": 12,
+      "team_id": 1034,
+      "placement": 8,
+      "kills": 9,
+      "players_landed": 4,
+      "x_norm": 0.3155,
+      "y_norm": 0.3089,
+      "x_px": 1212,
+      "y_px": 1186,
+      "players": [
+        {
+          "player_id": 11100,
+          "pubg_name": "Romisame",
+          "x_norm": 0.3149,
+          "y_norm": 0.3088,
+          "x_px": 1209,
+          "y_px": 1186
+        },
+        {
+          "player_id": 11101,
+          "pubg_name": "Berliini",
+          "x_norm": 0.3183,
+          "y_norm": 0.3102,
+          "x_px": 1222,
+          "y_px": 1191
+        },
+        {
+          "player_id": 11102,
+          "pubg_name": "MahtiMarsalkka",
+          "x_norm": 0.3141,
+          "y_norm": 0.3083,
+          "x_px": 1206,
+          "y_px": 1184
+        },
+        {
+          "player_id": 11103,
+          "pubg_name": "JanGun",
+          "x_norm": 0.3148,
+          "y_norm": 0.3085,
+          "x_px": 1209,
+          "y_px": 1184
+        }
+      ]
+    },
+    {
+      "match_id": 161,
+      "session_name": "Day 11",
+      "match_number": 1,
+      "played_at": "2026-11-23T18:03:45.000Z",
+      "map_id": 12,
+      "team_id": 2372,
+      "placement": 9,
+      "kills": 0,
+      "players_landed": 4,
+      "x_norm": 0.4685,
+      "y_norm": 0.1603,
+      "x_px": 1799,
+      "y_px": 616,
+      "players": [
+        {
+          "player_id": 11111,
+          "pubg_name": "Pr0us",
+          "x_norm": 0.4633,
+          "y_norm": 0.1593,
+          "x_px": 1779,
+          "y_px": 612
+        },
+        {
+          "player_id": 11112,
+          "pubg_name": "Herra47",
+          "x_norm": 0.4729,
+          "y_norm": 0.1429,
+          "x_px": 1816,
+          "y_px": 549
+        },
+        {
+          "player_id": 11113,
+          "pubg_name": "Hemis85",
+          "x_norm": 0.4755,
+          "y_norm": 0.1719,
+          "x_px": 1826,
+          "y_px": 660
+        },
+        {
+          "player_id": 11114,
+          "pubg_name": "VituixMan_",
+          "x_norm": 0.4622,
+          "y_norm": 0.1671,
+          "x_px": 1775,
+          "y_px": 642
+        }
+      ]
+    },
+    {
+      "match_id": 161,
+      "session_name": "Day 11",
+      "match_number": 1,
+      "played_at": "2026-11-23T18:03:45.000Z",
+      "map_id": 12,
+      "team_id": 2390,
+      "placement": 10,
+      "kills": 0,
+      "players_landed": 4,
+      "x_norm": 0.3413,
+      "y_norm": 0.5276,
+      "x_px": 1311,
+      "y_px": 2026,
+      "players": [
+        {
+          "player_id": 11084,
+          "pubg_name": "codesnae",
+          "x_norm": 0.3753,
+          "y_norm": 0.5517,
+          "x_px": 1441,
+          "y_px": 2118
+        },
+        {
+          "player_id": 11085,
+          "pubg_name": "seven_dc",
+          "x_norm": 0.2733,
+          "y_norm": 0.5655,
+          "x_px": 1049,
+          "y_px": 2171
+        },
+        {
+          "player_id": 11086,
+          "pubg_name": "delzic",
+          "x_norm": 0.3327,
+          "y_norm": 0.5244,
+          "x_px": 1277,
+          "y_px": 2014
+        },
+        {
+          "player_id": 11087,
+          "pubg_name": "Not_9",
+          "x_norm": 0.3841,
+          "y_norm": 0.4686,
+          "x_px": 1475,
+          "y_px": 1800
+        }
+      ]
+    },
+    {
+      "match_id": 161,
+      "session_name": "Day 11",
+      "match_number": 1,
+      "played_at": "2026-11-23T18:03:45.000Z",
+      "map_id": 12,
+      "team_id": 306,
+      "placement": 11,
+      "kills": 3,
+      "players_landed": 4,
+      "x_norm": 0.7229,
+      "y_norm": 0.3218,
+      "x_px": 2776,
+      "y_px": 1236,
+      "players": [
+        {
+          "player_id": 11068,
+          "pubg_name": "osmoo",
+          "x_norm": 0.7424,
+          "y_norm": 0.3209,
+          "x_px": 2851,
+          "y_px": 1232
+        },
+        {
+          "player_id": 11069,
+          "pubg_name": "Wirtane",
+          "x_norm": 0.7302,
+          "y_norm": 0.3191,
+          "x_px": 2804,
+          "y_px": 1225
+        },
+        {
+          "player_id": 11070,
+          "pubg_name": "Targaryen73",
+          "x_norm": 0.6795,
+          "y_norm": 0.3247,
+          "x_px": 2609,
+          "y_px": 1247
+        },
+        {
+          "player_id": 11071,
+          "pubg_name": "Tiger-Fi",
+          "x_norm": 0.7393,
+          "y_norm": 0.3226,
+          "x_px": 2839,
+          "y_px": 1239
+        }
+      ]
+    },
+    {
+      "match_id": 161,
+      "session_name": "Day 11",
+      "match_number": 1,
+      "played_at": "2026-11-23T18:03:45.000Z",
+      "map_id": 12,
+      "team_id": 2345,
+      "placement": 12,
+      "kills": 2,
+      "players_landed": 4,
+      "x_norm": 0.3591,
+      "y_norm": 0.6428,
+      "x_px": 1379,
+      "y_px": 2469,
+      "players": [
+        {
+          "player_id": 11092,
+          "pubg_name": "JuxuPuxu",
+          "x_norm": 0.4319,
+          "y_norm": 0.5721,
+          "x_px": 1658,
+          "y_px": 2197
+        },
+        {
+          "player_id": 11093,
+          "pubg_name": "kesaesa",
+          "x_norm": 0.3613,
+          "y_norm": 0.6638,
+          "x_px": 1387,
+          "y_px": 2549
+        },
+        {
+          "player_id": 11094,
+          "pubg_name": "RedLine5544",
+          "x_norm": 0.3432,
+          "y_norm": 0.6894,
+          "x_px": 1318,
+          "y_px": 2647
+        },
+        {
+          "player_id": 11095,
+          "pubg_name": "azgah",
+          "x_norm": 0.2999,
+          "y_norm": 0.6461,
+          "x_px": 1152,
+          "y_px": 2481
+        }
+      ]
+    },
+    {
+      "match_id": 161,
+      "session_name": "Day 11",
+      "match_number": 1,
+      "played_at": "2026-11-23T18:03:45.000Z",
+      "map_id": 12,
+      "team_id": 2396,
+      "placement": 13,
+      "kills": 4,
+      "players_landed": 3,
+      "x_norm": 0.2129,
+      "y_norm": 0.3544,
+      "x_px": 818,
+      "y_px": 1361,
+      "players": [
+        {
+          "player_id": 11062,
+          "pubg_name": "entoz",
+          "x_norm": 0.2015,
+          "y_norm": 0.3641,
+          "x_px": 774,
+          "y_px": 1398
+        },
+        {
+          "player_id": 11063,
+          "pubg_name": "CryptHash",
+          "x_norm": 0.2631,
+          "y_norm": 0.3421,
+          "x_px": 1010,
+          "y_px": 1314
+        },
+        {
+          "player_id": 11064,
+          "pubg_name": "i-Trap",
+          "x_norm": 0.1742,
+          "y_norm": 0.357,
+          "x_px": 669,
+          "y_px": 1371
+        }
+      ]
+    },
+    {
+      "match_id": 161,
+      "session_name": "Day 11",
+      "match_number": 1,
+      "played_at": "2026-11-23T18:03:45.000Z",
+      "map_id": 12,
+      "team_id": 2377,
+      "placement": 14,
+      "kills": 2,
+      "players_landed": 4,
+      "x_norm": 0.5155,
+      "y_norm": 0.4088,
+      "x_px": 1979,
+      "y_px": 1570,
+      "players": [
+        {
+          "player_id": 11088,
+          "pubg_name": "6pak",
+          "x_norm": 0.5147,
+          "y_norm": 0.3984,
+          "x_px": 1976,
+          "y_px": 1530
+        },
+        {
+          "player_id": 11089,
+          "pubg_name": "Perat0r",
+          "x_norm": 0.5004,
+          "y_norm": 0.4222,
+          "x_px": 1921,
+          "y_px": 1621
+        },
+        {
+          "player_id": 11090,
+          "pubg_name": "Blooffi",
+          "x_norm": 0.5328,
+          "y_norm": 0.414,
+          "x_px": 2046,
+          "y_px": 1590
+        },
+        {
+          "player_id": 11091,
+          "pubg_name": "Raaski_",
+          "x_norm": 0.5141,
+          "y_norm": 0.4006,
+          "x_px": 1974,
+          "y_px": 1538
+        }
+      ]
+    },
+    {
+      "match_id": 161,
+      "session_name": "Day 11",
+      "match_number": 1,
+      "played_at": "2026-11-23T18:03:45.000Z",
+      "map_id": 12,
+      "team_id": 2367,
+      "placement": 15,
+      "kills": 0,
+      "players_landed": 3,
+      "x_norm": 0.4902,
+      "y_norm": 0.3549,
+      "x_px": 1882,
+      "y_px": 1363,
+      "players": [
+        {
+          "player_id": 11115,
+          "pubg_name": "MaitomiesDan",
+          "x_norm": 0.488,
+          "y_norm": 0.3698,
+          "x_px": 1874,
+          "y_px": 1420
+        },
+        {
+          "player_id": 11116,
+          "pubg_name": "EliasJPD",
+          "x_norm": 0.479,
+          "y_norm": 0.3481,
+          "x_px": 1839,
+          "y_px": 1337
+        },
+        {
+          "player_id": 11117,
+          "pubg_name": "TinPPa-T",
+          "x_norm": 0.5037,
+          "y_norm": 0.3466,
+          "x_px": 1934,
+          "y_px": 1331
+        }
+      ]
+    },
+    {
+      "match_id": 161,
+      "session_name": "Day 11",
+      "match_number": 1,
+      "played_at": "2026-11-23T18:03:45.000Z",
+      "map_id": 12,
+      "team_id": 66,
+      "placement": 16,
+      "kills": 0,
+      "players_landed": 4,
+      "x_norm": 0.6757,
+      "y_norm": 0.2805,
+      "x_px": 2595,
+      "y_px": 1077,
+      "players": [
+        {
+          "player_id": 11096,
+          "pubg_name": "Aicer",
+          "x_norm": 0.6759,
+          "y_norm": 0.2763,
+          "x_px": 2595,
+          "y_px": 1061
+        },
+        {
+          "player_id": 11097,
+          "pubg_name": "Slobby_",
+          "x_norm": 0.6741,
+          "y_norm": 0.2795,
+          "x_px": 2589,
+          "y_px": 1073
+        },
+        {
+          "player_id": 11098,
+          "pubg_name": "Kaahari",
+          "x_norm": 0.6737,
+          "y_norm": 0.2825,
+          "x_px": 2587,
+          "y_px": 1085
+        },
+        {
+          "player_id": 11099,
+          "pubg_name": "MAdF1N",
+          "x_norm": 0.6793,
+          "y_norm": 0.284,
+          "x_px": 2608,
+          "y_px": 1090
+        }
+      ]
+    },
+    {
+      "match_id": 161,
+      "session_name": "Day 11",
+      "match_number": 1,
+      "played_at": "2026-11-23T18:03:45.000Z",
+      "map_id": 12,
+      "team_id": 2382,
+      "placement": 17,
+      "kills": 0,
+      "players_landed": 4,
+      "x_norm": 0.3721,
+      "y_norm": 0.4092,
+      "x_px": 1429,
+      "y_px": 1571,
+      "players": [
+        {
+          "player_id": 11072,
+          "pubg_name": "Marlemshake",
+          "x_norm": 0.3546,
+          "y_norm": 0.4249,
+          "x_px": 1361,
+          "y_px": 1631
+        },
+        {
+          "player_id": 11073,
+          "pubg_name": "Errno452",
+          "x_norm": 0.3809,
+          "y_norm": 0.3936,
+          "x_px": 1463,
+          "y_px": 1511
+        },
+        {
+          "player_id": 11074,
+          "pubg_name": "Keljukossi",
+          "x_norm": 0.3686,
+          "y_norm": 0.3857,
+          "x_px": 1415,
+          "y_px": 1481
+        },
+        {
+          "player_id": 11075,
+          "pubg_name": "perusmaukka",
+          "x_norm": 0.3844,
+          "y_norm": 0.4326,
+          "x_px": 1476,
+          "y_px": 1661
+        }
+      ]
+    },
+    {
+      "match_id": 161,
+      "session_name": "Day 11",
+      "match_number": 1,
+      "played_at": "2026-11-23T18:03:45.000Z",
+      "map_id": 12,
+      "team_id": 749,
+      "placement": 18,
+      "kills": 0,
+      "players_landed": 4,
+      "x_norm": 0.5388,
+      "y_norm": 0.5118,
+      "x_px": 2069,
+      "y_px": 1965,
+      "players": [
+        {
+          "player_id": 11118,
+          "pubg_name": "Takajeejee",
+          "x_norm": 0.5279,
+          "y_norm": 0.5466,
+          "x_px": 2027,
+          "y_px": 2099
+        },
+        {
+          "player_id": 11119,
+          "pubg_name": "M4rjis",
+          "x_norm": 0.568,
+          "y_norm": 0.5168,
+          "x_px": 2181,
+          "y_px": 1985
+        },
+        {
+          "player_id": 11120,
+          "pubg_name": "KEKSTADT",
+          "x_norm": 0.5701,
+          "y_norm": 0.5071,
+          "x_px": 2189,
+          "y_px": 1947
+        },
+        {
+          "player_id": 11121,
+          "pubg_name": "Ortixeri",
+          "x_norm": 0.4893,
+          "y_norm": 0.4767,
+          "x_px": 1879,
+          "y_px": 1830
+        }
+      ]
+    },
+    {
+      "match_id": 162,
+      "session_name": "Day 11",
+      "match_number": 2,
+      "played_at": "2026-11-23T18:42:05.000Z",
+      "map_id": 12,
+      "team_id": 2372,
+      "placement": 1,
+      "kills": 7,
+      "players_landed": 4,
+      "x_norm": 0.5602,
+      "y_norm": 0.7686,
+      "x_px": 2151,
+      "y_px": 2951,
+      "players": [
+        {
+          "player_id": 11145,
+          "pubg_name": "VituixMan_",
+          "x_norm": 0.5449,
+          "y_norm": 0.7637,
+          "x_px": 2093,
+          "y_px": 2932
+        },
+        {
+          "player_id": 11146,
+          "pubg_name": "Herra47",
+          "x_norm": 0.5671,
+          "y_norm": 0.777,
+          "x_px": 2178,
+          "y_px": 2984
+        },
+        {
+          "player_id": 11147,
+          "pubg_name": "Pr0us",
+          "x_norm": 0.5511,
+          "y_norm": 0.7609,
+          "x_px": 2116,
+          "y_px": 2922
+        },
+        {
+          "player_id": 11148,
+          "pubg_name": "Hemis85",
+          "x_norm": 0.5775,
+          "y_norm": 0.7728,
+          "x_px": 2218,
+          "y_px": 2968
+        }
+      ]
+    },
+    {
+      "match_id": 162,
+      "session_name": "Day 11",
+      "match_number": 2,
+      "played_at": "2026-11-23T18:42:05.000Z",
+      "map_id": 12,
+      "team_id": 2390,
+      "placement": 2,
+      "kills": 11,
+      "players_landed": 4,
+      "x_norm": 0.6695,
+      "y_norm": 0.5839,
+      "x_px": 2571,
+      "y_px": 2242,
+      "players": [
+        {
+          "player_id": 11153,
+          "pubg_name": "seven_dc",
+          "x_norm": 0.6609,
+          "y_norm": 0.6053,
+          "x_px": 2538,
+          "y_px": 2324
+        },
+        {
+          "player_id": 11154,
+          "pubg_name": "delzic",
+          "x_norm": 0.685,
+          "y_norm": 0.6159,
+          "x_px": 2630,
+          "y_px": 2365
+        },
+        {
+          "player_id": 11155,
+          "pubg_name": "Not_9",
+          "x_norm": 0.7022,
+          "y_norm": 0.551,
+          "x_px": 2696,
+          "y_px": 2116
+        },
+        {
+          "player_id": 11156,
+          "pubg_name": "codesnae",
+          "x_norm": 0.6299,
+          "y_norm": 0.5634,
+          "x_px": 2419,
+          "y_px": 2163
+        }
+      ]
+    },
+    {
+      "match_id": 162,
+      "session_name": "Day 11",
+      "match_number": 2,
+      "played_at": "2026-11-23T18:42:05.000Z",
+      "map_id": 12,
+      "team_id": 2396,
+      "placement": 3,
+      "kills": 9,
+      "players_landed": 3,
+      "x_norm": 0.127,
+      "y_norm": 0.5095,
+      "x_px": 488,
+      "y_px": 1956,
+      "players": [
+        {
+          "player_id": 11134,
+          "pubg_name": "CryptHash",
+          "x_norm": 0.1377,
+          "y_norm": 0.4708,
+          "x_px": 529,
+          "y_px": 1808
+        },
+        {
+          "player_id": 11135,
+          "pubg_name": "entoz",
+          "x_norm": 0.1184,
+          "y_norm": 0.5459,
+          "x_px": 455,
+          "y_px": 2096
+        },
+        {
+          "player_id": 11136,
+          "pubg_name": "i-Trap",
+          "x_norm": 0.1249,
+          "y_norm": 0.5118,
+          "x_px": 480,
+          "y_px": 1965
+        }
+      ]
+    },
+    {
+      "match_id": 162,
+      "session_name": "Day 11",
+      "match_number": 2,
+      "played_at": "2026-11-23T18:42:05.000Z",
+      "map_id": 12,
+      "team_id": 2384,
+      "placement": 4,
+      "kills": 3,
+      "players_landed": 4,
+      "x_norm": 0.5968,
+      "y_norm": 0.4166,
+      "x_px": 2292,
+      "y_px": 1600,
+      "players": [
+        {
+          "player_id": 11126,
+          "pubg_name": "bob_hans",
+          "x_norm": 0.6076,
+          "y_norm": 0.4202,
+          "x_px": 2333,
+          "y_px": 1613
+        },
+        {
+          "player_id": 11127,
+          "pubg_name": "ch33ts",
+          "x_norm": 0.5882,
+          "y_norm": 0.4016,
+          "x_px": 2259,
+          "y_px": 1542
+        },
+        {
+          "player_id": 11128,
+          "pubg_name": "InsaneAsylum",
+          "x_norm": 0.6413,
+          "y_norm": 0.4623,
+          "x_px": 2463,
+          "y_px": 1775
+        },
+        {
+          "player_id": 11129,
+          "pubg_name": "salampah",
+          "x_norm": 0.5503,
+          "y_norm": 0.3821,
+          "x_px": 2113,
+          "y_px": 1467
+        }
+      ]
+    },
+    {
+      "match_id": 162,
+      "session_name": "Day 11",
+      "match_number": 2,
+      "played_at": "2026-11-23T18:42:05.000Z",
+      "map_id": 12,
+      "team_id": 2382,
+      "placement": 5,
+      "kills": 1,
+      "players_landed": 4,
+      "x_norm": 0.3346,
+      "y_norm": 0.5066,
+      "x_px": 1285,
+      "y_px": 1946,
+      "players": [
+        {
+          "player_id": 11181,
+          "pubg_name": "Keljukossi",
+          "x_norm": 0.3319,
+          "y_norm": 0.5256,
+          "x_px": 1275,
+          "y_px": 2018
+        },
+        {
+          "player_id": 11182,
+          "pubg_name": "Errno452",
+          "x_norm": 0.333,
+          "y_norm": 0.5243,
+          "x_px": 1279,
+          "y_px": 2013
+        },
+        {
+          "player_id": 11183,
+          "pubg_name": "perusmaukka",
+          "x_norm": 0.3491,
+          "y_norm": 0.4927,
+          "x_px": 1341,
+          "y_px": 1892
+        },
+        {
+          "player_id": 11184,
+          "pubg_name": "Marlemshake",
+          "x_norm": 0.3243,
+          "y_norm": 0.484,
+          "x_px": 1245,
+          "y_px": 1858
+        }
+      ]
+    },
+    {
+      "match_id": 162,
+      "session_name": "Day 11",
+      "match_number": 2,
+      "played_at": "2026-11-23T18:42:05.000Z",
+      "map_id": 12,
+      "team_id": 66,
+      "placement": 6,
+      "kills": 6,
+      "players_landed": 4,
+      "x_norm": 0.6011,
+      "y_norm": 0.5439,
+      "x_px": 2308,
+      "y_px": 2088,
+      "players": [
+        {
+          "player_id": 11130,
+          "pubg_name": "Kaahari",
+          "x_norm": 0.6047,
+          "y_norm": 0.5346,
+          "x_px": 2322,
+          "y_px": 2053
+        },
+        {
+          "player_id": 11131,
+          "pubg_name": "Aicer",
+          "x_norm": 0.5975,
+          "y_norm": 0.5565,
+          "x_px": 2294,
+          "y_px": 2137
+        },
+        {
+          "player_id": 11132,
+          "pubg_name": "MAdF1N",
+          "x_norm": 0.5976,
+          "y_norm": 0.5494,
+          "x_px": 2295,
+          "y_px": 2110
+        },
+        {
+          "player_id": 11133,
+          "pubg_name": "Slobby_",
+          "x_norm": 0.6046,
+          "y_norm": 0.535,
+          "x_px": 2322,
+          "y_px": 2054
+        }
+      ]
+    },
+    {
+      "match_id": 162,
+      "session_name": "Day 11",
+      "match_number": 2,
+      "played_at": "2026-11-23T18:42:05.000Z",
+      "map_id": 12,
+      "team_id": 2439,
+      "placement": 7,
+      "kills": 4,
+      "players_landed": 4,
+      "x_norm": 0.1979,
+      "y_norm": 0.7542,
+      "x_px": 760,
+      "y_px": 2896,
+      "players": [
+        {
+          "player_id": 11161,
+          "pubg_name": "Jassi__",
+          "x_norm": 0.1956,
+          "y_norm": 0.7629,
+          "x_px": 751,
+          "y_px": 2930
+        },
+        {
+          "player_id": 11162,
+          "pubg_name": "roskakuski",
+          "x_norm": 0.2216,
+          "y_norm": 0.7713,
+          "x_px": 851,
+          "y_px": 2962
+        },
+        {
+          "player_id": 11163,
+          "pubg_name": "Yes_Copyleft",
+          "x_norm": 0.1857,
+          "y_norm": 0.7579,
+          "x_px": 713,
+          "y_px": 2910
+        },
+        {
+          "player_id": 11164,
+          "pubg_name": "Maekae",
+          "x_norm": 0.1885,
+          "y_norm": 0.7248,
+          "x_px": 724,
+          "y_px": 2783
+        }
+      ]
+    },
+    {
+      "match_id": 162,
+      "session_name": "Day 11",
+      "match_number": 2,
+      "played_at": "2026-11-23T18:42:05.000Z",
+      "map_id": 12,
+      "team_id": 2345,
+      "placement": 8,
+      "kills": 13,
+      "players_landed": 4,
+      "x_norm": 0.3755,
+      "y_norm": 0.6683,
+      "x_px": 1442,
+      "y_px": 2566,
+      "players": [
+        {
+          "player_id": 11177,
+          "pubg_name": "JuxuPuxu",
+          "x_norm": 0.4165,
+          "y_norm": 0.634,
+          "x_px": 1599,
+          "y_px": 2435
+        },
+        {
+          "player_id": 11178,
+          "pubg_name": "kesaesa",
+          "x_norm": 0.3742,
+          "y_norm": 0.6652,
+          "x_px": 1437,
+          "y_px": 2554
+        },
+        {
+          "player_id": 11179,
+          "pubg_name": "RedLine5544",
+          "x_norm": 0.3699,
+          "y_norm": 0.6891,
+          "x_px": 1420,
+          "y_px": 2646
+        },
+        {
+          "player_id": 11180,
+          "pubg_name": "azgah",
+          "x_norm": 0.3415,
+          "y_norm": 0.6848,
+          "x_px": 1311,
+          "y_px": 2630
+        }
+      ]
+    },
+    {
+      "match_id": 162,
+      "session_name": "Day 11",
+      "match_number": 2,
+      "played_at": "2026-11-23T18:42:05.000Z",
+      "map_id": 12,
+      "team_id": 2381,
+      "placement": 9,
+      "kills": 2,
+      "players_landed": 4,
+      "x_norm": 0.4483,
+      "y_norm": 0.5037,
+      "x_px": 1721,
+      "y_px": 1934,
+      "players": [
+        {
+          "player_id": 11157,
+          "pubg_name": "Mazena",
+          "x_norm": 0.4539,
+          "y_norm": 0.5084,
+          "x_px": 1743,
+          "y_px": 1952
+        },
+        {
+          "player_id": 11158,
+          "pubg_name": "Hwak",
+          "x_norm": 0.465,
+          "y_norm": 0.5157,
+          "x_px": 1786,
+          "y_px": 1980
+        },
+        {
+          "player_id": 11159,
+          "pubg_name": "LARDSHOCKER",
+          "x_norm": 0.4488,
+          "y_norm": 0.5038,
+          "x_px": 1723,
+          "y_px": 1934
+        },
+        {
+          "player_id": 11160,
+          "pubg_name": "keppikeijo",
+          "x_norm": 0.4255,
+          "y_norm": 0.487,
+          "x_px": 1634,
+          "y_px": 1870
+        }
+      ]
+    },
+    {
+      "match_id": 162,
+      "session_name": "Day 11",
+      "match_number": 2,
+      "played_at": "2026-11-23T18:42:05.000Z",
+      "map_id": 12,
+      "team_id": 19,
+      "placement": 10,
+      "kills": 3,
+      "players_landed": 4,
+      "x_norm": 0.8534,
+      "y_norm": 0.5541,
+      "x_px": 3277,
+      "y_px": 2128,
+      "players": [
+        {
+          "player_id": 11149,
+          "pubg_name": "Donitsit",
+          "x_norm": 0.8722,
+          "y_norm": 0.5445,
+          "x_px": 3349,
+          "y_px": 2091
+        },
+        {
+          "player_id": 11150,
+          "pubg_name": "LordNyr",
+          "x_norm": 0.8405,
+          "y_norm": 0.5668,
+          "x_px": 3228,
+          "y_px": 2176
+        },
+        {
+          "player_id": 11151,
+          "pubg_name": "GYROFIN",
+          "x_norm": 0.8237,
+          "y_norm": 0.5515,
+          "x_px": 3163,
+          "y_px": 2118
+        },
+        {
+          "player_id": 11152,
+          "pubg_name": "Johnny-Two-Times",
+          "x_norm": 0.8771,
+          "y_norm": 0.5537,
+          "x_px": 3368,
+          "y_px": 2126
+        }
+      ]
+    },
+    {
+      "match_id": 162,
+      "session_name": "Day 11",
+      "match_number": 2,
+      "played_at": "2026-11-23T18:42:05.000Z",
+      "map_id": 12,
+      "team_id": 1034,
+      "placement": 11,
+      "kills": 0,
+      "players_landed": 4,
+      "x_norm": 0.1737,
+      "y_norm": 0.4165,
+      "x_px": 667,
+      "y_px": 1599,
+      "players": [
+        {
+          "player_id": 11141,
+          "pubg_name": "MahtiMarsalkka",
+          "x_norm": 0.1578,
+          "y_norm": 0.433,
+          "x_px": 606,
+          "y_px": 1663
+        },
+        {
+          "player_id": 11142,
+          "pubg_name": "Romisame",
+          "x_norm": 0.205,
+          "y_norm": 0.4147,
+          "x_px": 787,
+          "y_px": 1592
+        },
+        {
+          "player_id": 11143,
+          "pubg_name": "Berliini",
+          "x_norm": 0.1539,
+          "y_norm": 0.4073,
+          "x_px": 591,
+          "y_px": 1564
+        },
+        {
+          "player_id": 11144,
+          "pubg_name": "JanGun",
+          "x_norm": 0.1779,
+          "y_norm": 0.4111,
+          "x_px": 683,
+          "y_px": 1579
+        }
+      ]
+    },
+    {
+      "match_id": 162,
+      "session_name": "Day 11",
+      "match_number": 2,
+      "played_at": "2026-11-23T18:42:05.000Z",
+      "map_id": 12,
+      "team_id": 2416,
+      "placement": 12,
+      "kills": 0,
+      "players_landed": 4,
+      "x_norm": 0.2688,
+      "y_norm": 0.4832,
+      "x_px": 1032,
+      "y_px": 1856,
+      "players": [
+        {
+          "player_id": 11173,
+          "pubg_name": "KuiQula",
+          "x_norm": 0.2655,
+          "y_norm": 0.4854,
+          "x_px": 1020,
+          "y_px": 1864
+        },
+        {
+          "player_id": 11174,
+          "pubg_name": "AntiReal",
+          "x_norm": 0.271,
+          "y_norm": 0.4858,
+          "x_px": 1041,
+          "y_px": 1865
+        },
+        {
+          "player_id": 11175,
+          "pubg_name": "finpara66",
+          "x_norm": 0.2745,
+          "y_norm": 0.4799,
+          "x_px": 1054,
+          "y_px": 1843
+        },
+        {
+          "player_id": 11176,
+          "pubg_name": "Epitus",
+          "x_norm": 0.2643,
+          "y_norm": 0.4818,
+          "x_px": 1015,
+          "y_px": 1850
+        }
+      ]
+    },
+    {
+      "match_id": 162,
+      "session_name": "Day 11",
+      "match_number": 2,
+      "played_at": "2026-11-23T18:42:05.000Z",
+      "map_id": 12,
+      "team_id": 2394,
+      "placement": 13,
+      "kills": 1,
+      "players_landed": 4,
+      "x_norm": 0.7389,
+      "y_norm": 0.5879,
+      "x_px": 2837,
+      "y_px": 2258,
+      "players": [
+        {
+          "player_id": 11165,
+          "pubg_name": "garudi",
+          "x_norm": 0.7426,
+          "y_norm": 0.5786,
+          "x_px": 2852,
+          "y_px": 2222
+        },
+        {
+          "player_id": 11166,
+          "pubg_name": "rippenroppen",
+          "x_norm": 0.7161,
+          "y_norm": 0.5816,
+          "x_px": 2750,
+          "y_px": 2233
+        },
+        {
+          "player_id": 11167,
+          "pubg_name": "Joorppi",
+          "x_norm": 0.75,
+          "y_norm": 0.5985,
+          "x_px": 2880,
+          "y_px": 2298
+        },
+        {
+          "player_id": 11168,
+          "pubg_name": "VonHu0h",
+          "x_norm": 0.7468,
+          "y_norm": 0.5929,
+          "x_px": 2868,
+          "y_px": 2277
+        }
+      ]
+    },
+    {
+      "match_id": 162,
+      "session_name": "Day 11",
+      "match_number": 2,
+      "played_at": "2026-11-23T18:42:05.000Z",
+      "map_id": 12,
+      "team_id": 2400,
+      "placement": 14,
+      "kills": 2,
+      "players_landed": 4,
+      "x_norm": 0.7252,
+      "y_norm": 0.7369,
+      "x_px": 2785,
+      "y_px": 2830,
+      "players": [
+        {
+          "player_id": 11169,
+          "pubg_name": "Moenster_",
+          "x_norm": 0.7359,
+          "y_norm": 0.7505,
+          "x_px": 2826,
+          "y_px": 2882
+        },
+        {
+          "player_id": 11170,
+          "pubg_name": "hawktub",
+          "x_norm": 0.7368,
+          "y_norm": 0.7303,
+          "x_px": 2829,
+          "y_px": 2804
+        },
+        {
+          "player_id": 11171,
+          "pubg_name": "Sykomayn",
+          "x_norm": 0.6788,
+          "y_norm": 0.7323,
+          "x_px": 2607,
+          "y_px": 2812
+        },
+        {
+          "player_id": 11172,
+          "pubg_name": "FO110K",
+          "x_norm": 0.7492,
+          "y_norm": 0.7344,
+          "x_px": 2877,
+          "y_px": 2820
+        }
+      ]
+    },
+    {
+      "match_id": 162,
+      "session_name": "Day 11",
+      "match_number": 2,
+      "played_at": "2026-11-23T18:42:05.000Z",
+      "map_id": 12,
+      "team_id": 306,
+      "placement": 15,
+      "kills": 0,
+      "players_landed": 4,
+      "x_norm": 0.7633,
+      "y_norm": 0.3698,
+      "x_px": 2931,
+      "y_px": 1420,
+      "players": [
+        {
+          "player_id": 11137,
+          "pubg_name": "Targaryen73",
+          "x_norm": 0.7621,
+          "y_norm": 0.3664,
+          "x_px": 2926,
+          "y_px": 1407
+        },
+        {
+          "player_id": 11138,
+          "pubg_name": "Tiger-Fi",
+          "x_norm": 0.7438,
+          "y_norm": 0.3214,
+          "x_px": 2856,
+          "y_px": 1234
+        },
+        {
+          "player_id": 11139,
+          "pubg_name": "osmoo",
+          "x_norm": 0.786,
+          "y_norm": 0.4256,
+          "x_px": 3018,
+          "y_px": 1634
+        },
+        {
+          "player_id": 11140,
+          "pubg_name": "Wirtane",
+          "x_norm": 0.7612,
+          "y_norm": 0.3656,
+          "x_px": 2923,
+          "y_px": 1404
+        }
+      ]
+    },
+    {
+      "match_id": 162,
+      "session_name": "Day 11",
+      "match_number": 2,
+      "played_at": "2026-11-23T18:42:05.000Z",
+      "map_id": 12,
+      "team_id": 749,
+      "placement": 16,
+      "kills": 0,
+      "players_landed": 4,
+      "x_norm": 0.5885,
+      "y_norm": 0.5553,
+      "x_px": 2260,
+      "y_px": 2132,
+      "players": [
+        {
+          "player_id": 11185,
+          "pubg_name": "M4rjis",
+          "x_norm": 0.5756,
+          "y_norm": 0.5102,
+          "x_px": 2210,
+          "y_px": 1959
+        },
+        {
+          "player_id": 11186,
+          "pubg_name": "KEKSTADT",
+          "x_norm": 0.599,
+          "y_norm": 0.5528,
+          "x_px": 2300,
+          "y_px": 2123
+        },
+        {
+          "player_id": 11187,
+          "pubg_name": "Ortixeri",
+          "x_norm": 0.5803,
+          "y_norm": 0.5967,
+          "x_px": 2228,
+          "y_px": 2291
+        },
+        {
+          "player_id": 11188,
+          "pubg_name": "Takajeejee",
+          "x_norm": 0.5988,
+          "y_norm": 0.5616,
+          "x_px": 2300,
+          "y_px": 2157
+        }
+      ]
+    },
+    {
+      "match_id": 162,
+      "session_name": "Day 11",
+      "match_number": 2,
+      "played_at": "2026-11-23T18:42:05.000Z",
+      "map_id": 12,
+      "team_id": 2367,
+      "placement": 17,
+      "kills": 1,
+      "players_landed": 4,
+      "x_norm": 0.4665,
+      "y_norm": 0.7318,
+      "x_px": 1791,
+      "y_px": 2810,
+      "players": [
+        {
+          "player_id": 11189,
+          "pubg_name": "TinPPa-T",
+          "x_norm": 0.4682,
+          "y_norm": 0.7525,
+          "x_px": 1798,
+          "y_px": 2890
+        },
+        {
+          "player_id": 11190,
+          "pubg_name": "EliasJPD",
+          "x_norm": 0.4676,
+          "y_norm": 0.7195,
+          "x_px": 1795,
+          "y_px": 2763
+        },
+        {
+          "player_id": 11191,
+          "pubg_name": "Mcfleezy",
+          "x_norm": 0.4683,
+          "y_norm": 0.7238,
+          "x_px": 1798,
+          "y_px": 2779
+        },
+        {
+          "player_id": 11192,
+          "pubg_name": "MaitomiesDan",
+          "x_norm": 0.4618,
+          "y_norm": 0.7312,
+          "x_px": 1773,
+          "y_px": 2808
+        }
+      ]
+    },
+    {
+      "match_id": 162,
+      "session_name": "Day 11",
+      "match_number": 2,
+      "played_at": "2026-11-23T18:42:05.000Z",
+      "map_id": 12,
+      "team_id": 2377,
+      "placement": 18,
+      "kills": 4,
+      "players_landed": 4,
+      "x_norm": 0.4697,
+      "y_norm": 0.701,
+      "x_px": 1804,
+      "y_px": 2692,
+      "players": [
+        {
+          "player_id": 11122,
+          "pubg_name": "Perat0r",
+          "x_norm": 0.4706,
+          "y_norm": 0.7017,
+          "x_px": 1807,
+          "y_px": 2694
+        },
+        {
+          "player_id": 11123,
+          "pubg_name": "6pak",
+          "x_norm": 0.4717,
+          "y_norm": 0.7006,
+          "x_px": 1811,
+          "y_px": 2690
+        },
+        {
+          "player_id": 11124,
+          "pubg_name": "Blooffi",
+          "x_norm": 0.4715,
+          "y_norm": 0.7024,
+          "x_px": 1811,
+          "y_px": 2697
+        },
+        {
+          "player_id": 11125,
+          "pubg_name": "Raaski_",
+          "x_norm": 0.4649,
+          "y_norm": 0.6994,
+          "x_px": 1785,
+          "y_px": 2686
+        }
+      ]
+    },
+    {
+      "match_id": 163,
+      "session_name": "Day 11",
+      "match_number": 3,
+      "played_at": "2026-11-23T19:22:22.000Z",
+      "map_id": 13,
+      "team_id": 2384,
+      "placement": 1,
+      "kills": 9,
+      "players_landed": 4,
+      "x_norm": 0.6029,
+      "y_norm": 0.6928,
+      "x_px": 2315,
+      "y_px": 2660,
+      "players": [
+        {
+          "player_id": 11252,
+          "pubg_name": "InsaneAsylum",
+          "x_norm": 0.6034,
+          "y_norm": 0.6857,
+          "x_px": 2317,
+          "y_px": 2633
+        },
+        {
+          "player_id": 11253,
+          "pubg_name": "salampah",
+          "x_norm": 0.5843,
+          "y_norm": 0.7093,
+          "x_px": 2244,
+          "y_px": 2724
+        },
+        {
+          "player_id": 11254,
+          "pubg_name": "bob_hans",
+          "x_norm": 0.6059,
+          "y_norm": 0.6974,
+          "x_px": 2327,
+          "y_px": 2678
+        },
+        {
+          "player_id": 11255,
+          "pubg_name": "ch33ts",
+          "x_norm": 0.618,
+          "y_norm": 0.679,
+          "x_px": 2373,
+          "y_px": 2607
+        }
+      ]
+    },
+    {
+      "match_id": 163,
+      "session_name": "Day 11",
+      "match_number": 3,
+      "played_at": "2026-11-23T19:22:22.000Z",
+      "map_id": 13,
+      "team_id": 19,
+      "placement": 2,
+      "kills": 9,
+      "players_landed": 4,
+      "x_norm": 0.6081,
+      "y_norm": 0.7817,
+      "x_px": 2335,
+      "y_px": 3002,
+      "players": [
+        {
+          "player_id": 11240,
+          "pubg_name": "GYROFIN",
+          "x_norm": 0.6364,
+          "y_norm": 0.7901,
+          "x_px": 2444,
+          "y_px": 3034
+        },
+        {
+          "player_id": 11241,
+          "pubg_name": "Donitsit",
+          "x_norm": 0.6319,
+          "y_norm": 0.7527,
+          "x_px": 2427,
+          "y_px": 2890
+        },
+        {
+          "player_id": 11242,
+          "pubg_name": "LordNyr",
+          "x_norm": 0.5994,
+          "y_norm": 0.7637,
+          "x_px": 2302,
+          "y_px": 2933
+        },
+        {
+          "player_id": 11243,
+          "pubg_name": "Johnny-Two-Times",
+          "x_norm": 0.5648,
+          "y_norm": 0.8202,
+          "x_px": 2169,
+          "y_px": 3150
+        }
+      ]
+    },
+    {
+      "match_id": 163,
+      "session_name": "Day 11",
+      "match_number": 3,
+      "played_at": "2026-11-23T19:22:22.000Z",
+      "map_id": 13,
+      "team_id": 2345,
+      "placement": 3,
+      "kills": 2,
+      "players_landed": 4,
+      "x_norm": 0.7741,
+      "y_norm": 0.5661,
+      "x_px": 2972,
+      "y_px": 2174,
+      "players": [
+        {
+          "player_id": 11259,
+          "pubg_name": "kesaesa",
+          "x_norm": 0.7979,
+          "y_norm": 0.5449,
+          "x_px": 3064,
+          "y_px": 2093
+        },
+        {
+          "player_id": 11260,
+          "pubg_name": "JuxuPuxu",
+          "x_norm": 0.7597,
+          "y_norm": 0.5924,
+          "x_px": 2917,
+          "y_px": 2275
+        },
+        {
+          "player_id": 11261,
+          "pubg_name": "azgah",
+          "x_norm": 0.778,
+          "y_norm": 0.551,
+          "x_px": 2988,
+          "y_px": 2116
+        },
+        {
+          "player_id": 11262,
+          "pubg_name": "RedLine5544",
+          "x_norm": 0.7607,
+          "y_norm": 0.5761,
+          "x_px": 2921,
+          "y_px": 2212
+        }
+      ]
+    },
+    {
+      "match_id": 163,
+      "session_name": "Day 11",
+      "match_number": 3,
+      "played_at": "2026-11-23T19:22:22.000Z",
+      "map_id": 13,
+      "team_id": 1034,
+      "placement": 4,
+      "kills": 3,
+      "players_landed": 4,
+      "x_norm": 0.7643,
+      "y_norm": 0.7611,
+      "x_px": 2935,
+      "y_px": 2923,
+      "players": [
+        {
+          "player_id": 11224,
+          "pubg_name": "Berliini",
+          "x_norm": 0.7618,
+          "y_norm": 0.7313,
+          "x_px": 2925,
+          "y_px": 2808
+        },
+        {
+          "player_id": 11225,
+          "pubg_name": "JanGun",
+          "x_norm": 0.7711,
+          "y_norm": 0.7564,
+          "x_px": 2961,
+          "y_px": 2905
+        },
+        {
+          "player_id": 11226,
+          "pubg_name": "Romisame",
+          "x_norm": 0.763,
+          "y_norm": 0.7865,
+          "x_px": 2930,
+          "y_px": 3020
+        },
+        {
+          "player_id": 11227,
+          "pubg_name": "MahtiMarsalkka",
+          "x_norm": 0.7613,
+          "y_norm": 0.7704,
+          "x_px": 2923,
+          "y_px": 2958
+        }
+      ]
+    },
+    {
+      "match_id": 163,
+      "session_name": "Day 11",
+      "match_number": 3,
+      "played_at": "2026-11-23T19:22:22.000Z",
+      "map_id": 13,
+      "team_id": 2400,
+      "placement": 5,
+      "kills": 11,
+      "players_landed": 4,
+      "x_norm": 0.4221,
+      "y_norm": 0.6248,
+      "x_px": 1621,
+      "y_px": 2399,
+      "players": [
+        {
+          "player_id": 11217,
+          "pubg_name": "Moenster_",
+          "x_norm": 0.4253,
+          "y_norm": 0.6282,
+          "x_px": 1633,
+          "y_px": 2412
+        },
+        {
+          "player_id": 11218,
+          "pubg_name": "hawktub",
+          "x_norm": 0.4409,
+          "y_norm": 0.6236,
+          "x_px": 1693,
+          "y_px": 2394
+        },
+        {
+          "player_id": 11219,
+          "pubg_name": "FO110K",
+          "x_norm": 0.4085,
+          "y_norm": 0.5742,
+          "x_px": 1569,
+          "y_px": 2205
+        },
+        {
+          "player_id": 11220,
+          "pubg_name": "Sykomayn",
+          "x_norm": 0.4135,
+          "y_norm": 0.6732,
+          "x_px": 1588,
+          "y_px": 2585
+        }
+      ]
+    },
+    {
+      "match_id": 163,
+      "session_name": "Day 11",
+      "match_number": 3,
+      "played_at": "2026-11-23T19:22:22.000Z",
+      "map_id": 13,
+      "team_id": 2396,
+      "placement": 6,
+      "kills": 2,
+      "players_landed": 3,
+      "x_norm": 0.1799,
+      "y_norm": 0.7383,
+      "x_px": 691,
+      "y_px": 2835,
+      "players": [
+        {
+          "player_id": 11221,
+          "pubg_name": "entoz",
+          "x_norm": 0.185,
+          "y_norm": 0.7364,
+          "x_px": 710,
+          "y_px": 2828
+        },
+        {
+          "player_id": 11222,
+          "pubg_name": "CryptHash",
+          "x_norm": 0.1792,
+          "y_norm": 0.7399,
+          "x_px": 688,
+          "y_px": 2841
+        },
+        {
+          "player_id": 11223,
+          "pubg_name": "i-Trap",
+          "x_norm": 0.1756,
+          "y_norm": 0.7386,
+          "x_px": 674,
+          "y_px": 2836
+        }
+      ]
+    },
+    {
+      "match_id": 163,
+      "session_name": "Day 11",
+      "match_number": 3,
+      "played_at": "2026-11-23T19:22:22.000Z",
+      "map_id": 13,
+      "team_id": 2372,
+      "placement": 7,
+      "kills": 6,
+      "players_landed": 4,
+      "x_norm": 0.6627,
+      "y_norm": 0.4778,
+      "x_px": 2545,
+      "y_px": 1835,
+      "players": [
+        {
+          "player_id": 11244,
+          "pubg_name": "Hemis85",
+          "x_norm": 0.6849,
+          "y_norm": 0.5032,
+          "x_px": 2630,
+          "y_px": 1932
+        },
+        {
+          "player_id": 11245,
+          "pubg_name": "Pr0us",
+          "x_norm": 0.6422,
+          "y_norm": 0.4675,
+          "x_px": 2466,
+          "y_px": 1795
+        },
+        {
+          "player_id": 11246,
+          "pubg_name": "Herra47",
+          "x_norm": 0.6424,
+          "y_norm": 0.4624,
+          "x_px": 2467,
+          "y_px": 1775
+        },
+        {
+          "player_id": 11247,
+          "pubg_name": "VituixMan_",
+          "x_norm": 0.6814,
+          "y_norm": 0.4781,
+          "x_px": 2616,
+          "y_px": 1836
+        }
+      ]
+    },
+    {
+      "match_id": 163,
+      "session_name": "Day 11",
+      "match_number": 3,
+      "played_at": "2026-11-23T19:22:22.000Z",
+      "map_id": 13,
+      "team_id": 306,
+      "placement": 8,
+      "kills": 1,
+      "players_landed": 4,
+      "x_norm": 0.4369,
+      "y_norm": 0.8595,
+      "x_px": 1678,
+      "y_px": 3301,
+      "players": [
+        {
+          "player_id": 11201,
+          "pubg_name": "Wirtane",
+          "x_norm": 0.4416,
+          "y_norm": 0.8808,
+          "x_px": 1696,
+          "y_px": 3382
+        },
+        {
+          "player_id": 11202,
+          "pubg_name": "Targaryen73",
+          "x_norm": 0.446,
+          "y_norm": 0.8232,
+          "x_px": 1713,
+          "y_px": 3161
+        },
+        {
+          "player_id": 11203,
+          "pubg_name": "Tiger-Fi",
+          "x_norm": 0.4426,
+          "y_norm": 0.8221,
+          "x_px": 1700,
+          "y_px": 3157
+        },
+        {
+          "player_id": 11204,
+          "pubg_name": "osmoo",
+          "x_norm": 0.4175,
+          "y_norm": 0.9119,
+          "x_px": 1603,
+          "y_px": 3502
+        }
+      ]
+    },
+    {
+      "match_id": 163,
+      "session_name": "Day 11",
+      "match_number": 3,
+      "played_at": "2026-11-23T19:22:22.000Z",
+      "map_id": 13,
+      "team_id": 2381,
+      "placement": 9,
+      "kills": 2,
+      "players_landed": 4,
+      "x_norm": 0.519,
+      "y_norm": 0.71,
+      "x_px": 1993,
+      "y_px": 2726,
+      "players": [
+        {
+          "player_id": 11205,
+          "pubg_name": "Mazena",
+          "x_norm": 0.5301,
+          "y_norm": 0.6894,
+          "x_px": 2036,
+          "y_px": 2647
+        },
+        {
+          "player_id": 11206,
+          "pubg_name": "LanausKone",
+          "x_norm": 0.5142,
+          "y_norm": 0.713,
+          "x_px": 1975,
+          "y_px": 2738
+        },
+        {
+          "player_id": 11207,
+          "pubg_name": "keppikeijo",
+          "x_norm": 0.4769,
+          "y_norm": 0.7322,
+          "x_px": 1831,
+          "y_px": 2812
+        },
+        {
+          "player_id": 11208,
+          "pubg_name": "Hwak",
+          "x_norm": 0.5546,
+          "y_norm": 0.7052,
+          "x_px": 2130,
+          "y_px": 2708
+        }
+      ]
+    },
+    {
+      "match_id": 163,
+      "session_name": "Day 11",
+      "match_number": 3,
+      "played_at": "2026-11-23T19:22:22.000Z",
+      "map_id": 13,
+      "team_id": 2439,
+      "placement": 10,
+      "kills": 0,
+      "players_landed": 4,
+      "x_norm": 0.1819,
+      "y_norm": 0.7306,
+      "x_px": 699,
+      "y_px": 2805,
+      "players": [
+        {
+          "player_id": 11228,
+          "pubg_name": "Yes_Copyleft",
+          "x_norm": 0.1832,
+          "y_norm": 0.7309,
+          "x_px": 703,
+          "y_px": 2807
+        },
+        {
+          "player_id": 11229,
+          "pubg_name": "Jassi__",
+          "x_norm": 0.1536,
+          "y_norm": 0.7352,
+          "x_px": 590,
+          "y_px": 2823
+        },
+        {
+          "player_id": 11230,
+          "pubg_name": "Maekae",
+          "x_norm": 0.2122,
+          "y_norm": 0.7279,
+          "x_px": 815,
+          "y_px": 2795
+        },
+        {
+          "player_id": 11231,
+          "pubg_name": "roskakuski",
+          "x_norm": 0.1788,
+          "y_norm": 0.7282,
+          "x_px": 687,
+          "y_px": 2796
+        }
+      ]
+    },
+    {
+      "match_id": 163,
+      "session_name": "Day 11",
+      "match_number": 3,
+      "played_at": "2026-11-23T19:22:22.000Z",
+      "map_id": 13,
+      "team_id": 2377,
+      "placement": 11,
+      "kills": 0,
+      "players_landed": 4,
+      "x_norm": 0.4505,
+      "y_norm": 0.5278,
+      "x_px": 1730,
+      "y_px": 2027,
+      "players": [
+        {
+          "player_id": 11232,
+          "pubg_name": "Blooffi",
+          "x_norm": 0.4424,
+          "y_norm": 0.5192,
+          "x_px": 1699,
+          "y_px": 1994
+        },
+        {
+          "player_id": 11233,
+          "pubg_name": "Perat0r",
+          "x_norm": 0.4491,
+          "y_norm": 0.5384,
+          "x_px": 1725,
+          "y_px": 2067
+        },
+        {
+          "player_id": 11234,
+          "pubg_name": "Raaski_",
+          "x_norm": 0.4507,
+          "y_norm": 0.519,
+          "x_px": 1731,
+          "y_px": 1993
+        },
+        {
+          "player_id": 11235,
+          "pubg_name": "6pak",
+          "x_norm": 0.4597,
+          "y_norm": 0.5345,
+          "x_px": 1765,
+          "y_px": 2052
+        }
+      ]
+    },
+    {
+      "match_id": 163,
+      "session_name": "Day 11",
+      "match_number": 3,
+      "played_at": "2026-11-23T19:22:22.000Z",
+      "map_id": 13,
+      "team_id": 749,
+      "placement": 12,
+      "kills": 4,
+      "players_landed": 4,
+      "x_norm": 0.2203,
+      "y_norm": 0.5547,
+      "x_px": 846,
+      "y_px": 2130,
+      "players": [
+        {
+          "player_id": 11213,
+          "pubg_name": "M4rjis",
+          "x_norm": 0.2128,
+          "y_norm": 0.5542,
+          "x_px": 817,
+          "y_px": 2128
+        },
+        {
+          "player_id": 11214,
+          "pubg_name": "KEKSTADT",
+          "x_norm": 0.2297,
+          "y_norm": 0.5713,
+          "x_px": 882,
+          "y_px": 2194
+        },
+        {
+          "player_id": 11215,
+          "pubg_name": "Ortixeri",
+          "x_norm": 0.2089,
+          "y_norm": 0.5837,
+          "x_px": 802,
+          "y_px": 2242
+        },
+        {
+          "player_id": 11216,
+          "pubg_name": "Takajeejee",
+          "x_norm": 0.2296,
+          "y_norm": 0.5098,
+          "x_px": 882,
+          "y_px": 1958
+        }
+      ]
+    },
+    {
+      "match_id": 163,
+      "session_name": "Day 11",
+      "match_number": 3,
+      "played_at": "2026-11-23T19:22:22.000Z",
+      "map_id": 13,
+      "team_id": 2390,
+      "placement": 13,
+      "kills": 7,
+      "players_landed": 4,
+      "x_norm": 0.5905,
+      "y_norm": 0.5333,
+      "x_px": 2268,
+      "y_px": 2048,
+      "players": [
+        {
+          "player_id": 11248,
+          "pubg_name": "seven_dc",
+          "x_norm": 0.5777,
+          "y_norm": 0.5479,
+          "x_px": 2218,
+          "y_px": 2104
+        },
+        {
+          "player_id": 11249,
+          "pubg_name": "codesnae",
+          "x_norm": 0.5791,
+          "y_norm": 0.5532,
+          "x_px": 2224,
+          "y_px": 2124
+        },
+        {
+          "player_id": 11250,
+          "pubg_name": "delzic",
+          "x_norm": 0.5888,
+          "y_norm": 0.5271,
+          "x_px": 2261,
+          "y_px": 2024
+        },
+        {
+          "player_id": 11251,
+          "pubg_name": "Not_9",
+          "x_norm": 0.6165,
+          "y_norm": 0.5048,
+          "x_px": 2367,
+          "y_px": 1938
+        }
+      ]
+    },
+    {
+      "match_id": 163,
+      "session_name": "Day 11",
+      "match_number": 3,
+      "played_at": "2026-11-23T19:22:22.000Z",
+      "map_id": 13,
+      "team_id": 2416,
+      "placement": 14,
+      "kills": 2,
+      "players_landed": 4,
+      "x_norm": 0.522,
+      "y_norm": 0.4878,
+      "x_px": 2005,
+      "y_px": 1873,
+      "players": [
+        {
+          "player_id": 11236,
+          "pubg_name": "Epitus",
+          "x_norm": 0.5851,
+          "y_norm": 0.5174,
+          "x_px": 2247,
+          "y_px": 1987
+        },
+        {
+          "player_id": 11237,
+          "pubg_name": "AntiReal",
+          "x_norm": 0.5047,
+          "y_norm": 0.4709,
+          "x_px": 1938,
+          "y_px": 1808
+        },
+        {
+          "player_id": 11238,
+          "pubg_name": "finpara66",
+          "x_norm": 0.492,
+          "y_norm": 0.492,
+          "x_px": 1889,
+          "y_px": 1889
+        },
+        {
+          "player_id": 11239,
+          "pubg_name": "KuiQula",
+          "x_norm": 0.5063,
+          "y_norm": 0.4707,
+          "x_px": 1944,
+          "y_px": 1808
+        }
+      ]
+    },
+    {
+      "match_id": 163,
+      "session_name": "Day 11",
+      "match_number": 3,
+      "played_at": "2026-11-23T19:22:22.000Z",
+      "map_id": 13,
+      "team_id": 2382,
+      "placement": 15,
+      "kills": 0,
+      "players_landed": 4,
+      "x_norm": 0.5532,
+      "y_norm": 0.6624,
+      "x_px": 2124,
+      "y_px": 2543,
+      "players": [
+        {
+          "player_id": 11193,
+          "pubg_name": "Marlemshake",
+          "x_norm": 0.54,
+          "y_norm": 0.6521,
+          "x_px": 2074,
+          "y_px": 2504
+        },
+        {
+          "player_id": 11194,
+          "pubg_name": "Keljukossi",
+          "x_norm": 0.5656,
+          "y_norm": 0.6688,
+          "x_px": 2172,
+          "y_px": 2568
+        },
+        {
+          "player_id": 11195,
+          "pubg_name": "Errno452",
+          "x_norm": 0.566,
+          "y_norm": 0.6636,
+          "x_px": 2174,
+          "y_px": 2548
+        },
+        {
+          "player_id": 11196,
+          "pubg_name": "perusmaukka",
+          "x_norm": 0.5412,
+          "y_norm": 0.6649,
+          "x_px": 2078,
+          "y_px": 2553
+        }
+      ]
+    },
+    {
+      "match_id": 163,
+      "session_name": "Day 11",
+      "match_number": 3,
+      "played_at": "2026-11-23T19:22:22.000Z",
+      "map_id": 13,
+      "team_id": 2394,
+      "placement": 16,
+      "kills": 0,
+      "players_landed": 4,
+      "x_norm": 0.3733,
+      "y_norm": 0.5678,
+      "x_px": 1434,
+      "y_px": 2180,
+      "players": [
+        {
+          "player_id": 11197,
+          "pubg_name": "garudi",
+          "x_norm": 0.3598,
+          "y_norm": 0.5559,
+          "x_px": 1382,
+          "y_px": 2135
+        },
+        {
+          "player_id": 11198,
+          "pubg_name": "rippenroppen",
+          "x_norm": 0.401,
+          "y_norm": 0.5771,
+          "x_px": 1540,
+          "y_px": 2216
+        },
+        {
+          "player_id": 11199,
+          "pubg_name": "VonHu0h",
+          "x_norm": 0.4194,
+          "y_norm": 0.5618,
+          "x_px": 1610,
+          "y_px": 2157
+        },
+        {
+          "player_id": 11200,
+          "pubg_name": "Joorppi",
+          "x_norm": 0.3131,
+          "y_norm": 0.5762,
+          "x_px": 1202,
+          "y_px": 2213
+        }
+      ]
+    },
+    {
+      "match_id": 163,
+      "session_name": "Day 11",
+      "match_number": 3,
+      "played_at": "2026-11-23T19:22:22.000Z",
+      "map_id": 13,
+      "team_id": 2367,
+      "placement": 17,
+      "kills": 0,
+      "players_landed": 3,
+      "x_norm": 0.3162,
+      "y_norm": 0.6469,
+      "x_px": 1214,
+      "y_px": 2484,
+      "players": [
+        {
+          "player_id": 11256,
+          "pubg_name": "MaitomiesDan",
+          "x_norm": 0.315,
+          "y_norm": 0.6314,
+          "x_px": 1210,
+          "y_px": 2424
+        },
+        {
+          "player_id": 11257,
+          "pubg_name": "EliasJPD",
+          "x_norm": 0.3159,
+          "y_norm": 0.6628,
+          "x_px": 1213,
+          "y_px": 2545
+        },
+        {
+          "player_id": 11258,
+          "pubg_name": "Mcfleezy",
+          "x_norm": 0.3177,
+          "y_norm": 0.6466,
+          "x_px": 1220,
+          "y_px": 2483
+        }
+      ]
+    },
+    {
+      "match_id": 163,
+      "session_name": "Day 11",
+      "match_number": 3,
+      "played_at": "2026-11-23T19:22:22.000Z",
+      "map_id": 13,
+      "team_id": 66,
+      "placement": 18,
+      "kills": 4,
+      "players_landed": 4,
+      "x_norm": 0.6236,
+      "y_norm": 0.5234,
+      "x_px": 2395,
+      "y_px": 2010,
+      "players": [
+        {
+          "player_id": 11209,
+          "pubg_name": "Slobby_",
+          "x_norm": 0.634,
+          "y_norm": 0.5246,
+          "x_px": 2435,
+          "y_px": 2014
+        },
+        {
+          "player_id": 11210,
+          "pubg_name": "Aicer",
+          "x_norm": 0.6187,
+          "y_norm": 0.5208,
+          "x_px": 2376,
+          "y_px": 2000
+        },
+        {
+          "player_id": 11211,
+          "pubg_name": "Kaahari",
+          "x_norm": 0.621,
+          "y_norm": 0.524,
+          "x_px": 2385,
+          "y_px": 2012
+        },
+        {
+          "player_id": 11212,
+          "pubg_name": "MAdF1N",
+          "x_norm": 0.6207,
+          "y_norm": 0.5241,
+          "x_px": 2384,
+          "y_px": 2013
+        }
+      ]
+    },
+    {
+      "match_id": 164,
+      "session_name": "Day 11",
+      "match_number": 4,
+      "played_at": "2026-11-23T20:02:49.000Z",
+      "map_id": 13,
+      "team_id": 2367,
+      "placement": 1,
+      "kills": 8,
+      "players_landed": 3,
+      "x_norm": 0.3196,
+      "y_norm": 0.6499,
+      "x_px": 1227,
+      "y_px": 2496,
+      "players": [
+        {
+          "player_id": 11326,
+          "pubg_name": "MaitomiesDan",
+          "x_norm": 0.3353,
+          "y_norm": 0.6402,
+          "x_px": 1287,
+          "y_px": 2458
+        },
+        {
+          "player_id": 11327,
+          "pubg_name": "Mcfleezy",
+          "x_norm": 0.3085,
+          "y_norm": 0.6493,
+          "x_px": 1184,
+          "y_px": 2493
+        },
+        {
+          "player_id": 11328,
+          "pubg_name": "EliasJPD",
+          "x_norm": 0.315,
+          "y_norm": 0.6602,
+          "x_px": 1209,
+          "y_px": 2535
+        }
+      ]
+    },
+    {
+      "match_id": 164,
+      "session_name": "Day 11",
+      "match_number": 4,
+      "played_at": "2026-11-23T20:02:49.000Z",
+      "map_id": 13,
+      "team_id": 2372,
+      "placement": 2,
+      "kills": 19,
+      "players_landed": 4,
+      "x_norm": 0.5779,
+      "y_norm": 0.4566,
+      "x_px": 2219,
+      "y_px": 1753,
+      "players": [
+        {
+          "player_id": 11263,
+          "pubg_name": "Hemis85",
+          "x_norm": 0.5812,
+          "y_norm": 0.4646,
+          "x_px": 2232,
+          "y_px": 1784
+        },
+        {
+          "player_id": 11264,
+          "pubg_name": "Pr0us",
+          "x_norm": 0.5849,
+          "y_norm": 0.4588,
+          "x_px": 2246,
+          "y_px": 1762
+        },
+        {
+          "player_id": 11265,
+          "pubg_name": "Herra47",
+          "x_norm": 0.5522,
+          "y_norm": 0.4612,
+          "x_px": 2120,
+          "y_px": 1771
+        },
+        {
+          "player_id": 11266,
+          "pubg_name": "VituixMan_",
+          "x_norm": 0.5933,
+          "y_norm": 0.4417,
+          "x_px": 2278,
+          "y_px": 1696
+        }
+      ]
+    },
+    {
+      "match_id": 164,
+      "session_name": "Day 11",
+      "match_number": 4,
+      "played_at": "2026-11-23T20:02:49.000Z",
+      "map_id": 13,
+      "team_id": 2381,
+      "placement": 3,
+      "kills": 2,
+      "players_landed": 4,
+      "x_norm": 0.3472,
+      "y_norm": 0.3795,
+      "x_px": 1333,
+      "y_px": 1457,
+      "players": [
+        {
+          "player_id": 11310,
+          "pubg_name": "LanausKone",
+          "x_norm": 0.3536,
+          "y_norm": 0.3737,
+          "x_px": 1358,
+          "y_px": 1435
+        },
+        {
+          "player_id": 11311,
+          "pubg_name": "keppikeijo",
+          "x_norm": 0.3223,
+          "y_norm": 0.3377,
+          "x_px": 1237,
+          "y_px": 1297
+        },
+        {
+          "player_id": 11312,
+          "pubg_name": "LARDSHOCKER",
+          "x_norm": 0.3924,
+          "y_norm": 0.3838,
+          "x_px": 1507,
+          "y_px": 1474
+        },
+        {
+          "player_id": 11313,
+          "pubg_name": "Mazena",
+          "x_norm": 0.3206,
+          "y_norm": 0.4229,
+          "x_px": 1231,
+          "y_px": 1624
+        }
+      ]
+    },
+    {
+      "match_id": 164,
+      "session_name": "Day 11",
+      "match_number": 4,
+      "played_at": "2026-11-23T20:02:49.000Z",
+      "map_id": 13,
+      "team_id": 2390,
+      "placement": 4,
+      "kills": 4,
+      "players_landed": 4,
+      "x_norm": 0.5951,
+      "y_norm": 0.5248,
+      "x_px": 2285,
+      "y_px": 2015,
+      "players": [
+        {
+          "player_id": 11322,
+          "pubg_name": "codesnae",
+          "x_norm": 0.5761,
+          "y_norm": 0.4935,
+          "x_px": 2212,
+          "y_px": 1895
+        },
+        {
+          "player_id": 11323,
+          "pubg_name": "Not_9",
+          "x_norm": 0.6037,
+          "y_norm": 0.5824,
+          "x_px": 2318,
+          "y_px": 2237
+        },
+        {
+          "player_id": 11324,
+          "pubg_name": "seven_dc",
+          "x_norm": 0.6162,
+          "y_norm": 0.505,
+          "x_px": 2366,
+          "y_px": 1939
+        },
+        {
+          "player_id": 11325,
+          "pubg_name": "delzic",
+          "x_norm": 0.5843,
+          "y_norm": 0.5182,
+          "x_px": 2244,
+          "y_px": 1990
+        }
+      ]
+    },
+    {
+      "match_id": 164,
+      "session_name": "Day 11",
+      "match_number": 4,
+      "played_at": "2026-11-23T20:02:49.000Z",
+      "map_id": 13,
+      "team_id": 2400,
+      "placement": 5,
+      "kills": 8,
+      "players_landed": 4,
+      "x_norm": 0.4236,
+      "y_norm": 0.6208,
+      "x_px": 1627,
+      "y_px": 2384,
+      "players": [
+        {
+          "player_id": 11298,
+          "pubg_name": "Moenster_",
+          "x_norm": 0.4327,
+          "y_norm": 0.6061,
+          "x_px": 1661,
+          "y_px": 2328
+        },
+        {
+          "player_id": 11299,
+          "pubg_name": "FO110K",
+          "x_norm": 0.4075,
+          "y_norm": 0.5805,
+          "x_px": 1565,
+          "y_px": 2229
+        },
+        {
+          "player_id": 11300,
+          "pubg_name": "hawktub",
+          "x_norm": 0.4407,
+          "y_norm": 0.6233,
+          "x_px": 1692,
+          "y_px": 2394
+        },
+        {
+          "player_id": 11301,
+          "pubg_name": "Sykomayn",
+          "x_norm": 0.4134,
+          "y_norm": 0.6733,
+          "x_px": 1588,
+          "y_px": 2585
+        }
+      ]
+    },
+    {
+      "match_id": 164,
+      "session_name": "Day 11",
+      "match_number": 4,
+      "played_at": "2026-11-23T20:02:49.000Z",
+      "map_id": 13,
+      "team_id": 1034,
+      "placement": 6,
+      "kills": 0,
+      "players_landed": 4,
+      "x_norm": 0.4167,
+      "y_norm": 0.2356,
+      "x_px": 1600,
+      "y_px": 905,
+      "players": [
+        {
+          "player_id": 11267,
+          "pubg_name": "JanGun",
+          "x_norm": 0.4037,
+          "y_norm": 0.2624,
+          "x_px": 1550,
+          "y_px": 1008
+        },
+        {
+          "player_id": 11268,
+          "pubg_name": "MahtiMarsalkka",
+          "x_norm": 0.4341,
+          "y_norm": 0.1966,
+          "x_px": 1667,
+          "y_px": 755
+        },
+        {
+          "player_id": 11269,
+          "pubg_name": "Romisame",
+          "x_norm": 0.4027,
+          "y_norm": 0.2366,
+          "x_px": 1547,
+          "y_px": 909
+        },
+        {
+          "player_id": 11270,
+          "pubg_name": "Berliini",
+          "x_norm": 0.4264,
+          "y_norm": 0.2469,
+          "x_px": 1637,
+          "y_px": 948
+        }
+      ]
+    },
+    {
+      "match_id": 164,
+      "session_name": "Day 11",
+      "match_number": 4,
+      "played_at": "2026-11-23T20:02:49.000Z",
+      "map_id": 13,
+      "team_id": 66,
+      "placement": 7,
+      "kills": 5,
+      "players_landed": 4,
+      "x_norm": 0.4512,
+      "y_norm": 0.3714,
+      "x_px": 1733,
+      "y_px": 1426,
+      "players": [
+        {
+          "player_id": 11318,
+          "pubg_name": "MAdF1N",
+          "x_norm": 0.4586,
+          "y_norm": 0.3593,
+          "x_px": 1761,
+          "y_px": 1380
+        },
+        {
+          "player_id": 11319,
+          "pubg_name": "Slobby_",
+          "x_norm": 0.4485,
+          "y_norm": 0.3775,
+          "x_px": 1722,
+          "y_px": 1449
+        },
+        {
+          "player_id": 11320,
+          "pubg_name": "Aicer",
+          "x_norm": 0.4488,
+          "y_norm": 0.3678,
+          "x_px": 1723,
+          "y_px": 1412
+        },
+        {
+          "player_id": 11321,
+          "pubg_name": "Kaahari",
+          "x_norm": 0.4489,
+          "y_norm": 0.381,
+          "x_px": 1724,
+          "y_px": 1463
+        }
+      ]
+    },
+    {
+      "match_id": 164,
+      "session_name": "Day 11",
+      "match_number": 4,
+      "played_at": "2026-11-23T20:02:49.000Z",
+      "map_id": 13,
+      "team_id": 2439,
+      "placement": 8,
+      "kills": 1,
+      "players_landed": 4,
+      "x_norm": 0.2313,
+      "y_norm": 0.3559,
+      "x_px": 888,
+      "y_px": 1367,
+      "players": [
+        {
+          "player_id": 11275,
+          "pubg_name": "Jassi__",
+          "x_norm": 0.2549,
+          "y_norm": 0.3506,
+          "x_px": 979,
+          "y_px": 1346
+        },
+        {
+          "player_id": 11276,
+          "pubg_name": "roskakuski",
+          "x_norm": 0.2165,
+          "y_norm": 0.3628,
+          "x_px": 831,
+          "y_px": 1393
+        },
+        {
+          "player_id": 11277,
+          "pubg_name": "Yes_Copyleft",
+          "x_norm": 0.2243,
+          "y_norm": 0.3485,
+          "x_px": 861,
+          "y_px": 1338
+        },
+        {
+          "player_id": 11278,
+          "pubg_name": "Maekae",
+          "x_norm": 0.2295,
+          "y_norm": 0.3618,
+          "x_px": 881,
+          "y_px": 1389
+        }
+      ]
+    },
+    {
+      "match_id": 164,
+      "session_name": "Day 11",
+      "match_number": 4,
+      "played_at": "2026-11-23T20:02:49.000Z",
+      "map_id": 13,
+      "team_id": 2416,
+      "placement": 9,
+      "kills": 1,
+      "players_landed": 4,
+      "x_norm": 0.4784,
+      "y_norm": 0.3682,
+      "x_px": 1837,
+      "y_px": 1414,
+      "players": [
+        {
+          "player_id": 11314,
+          "pubg_name": "Epitus",
+          "x_norm": 0.4843,
+          "y_norm": 0.3683,
+          "x_px": 1860,
+          "y_px": 1414
+        },
+        {
+          "player_id": 11315,
+          "pubg_name": "finpara66",
+          "x_norm": 0.4811,
+          "y_norm": 0.3637,
+          "x_px": 1847,
+          "y_px": 1397
+        },
+        {
+          "player_id": 11316,
+          "pubg_name": "AntiReal",
+          "x_norm": 0.4637,
+          "y_norm": 0.3901,
+          "x_px": 1781,
+          "y_px": 1498
+        },
+        {
+          "player_id": 11317,
+          "pubg_name": "KuiQula",
+          "x_norm": 0.4844,
+          "y_norm": 0.3506,
+          "x_px": 1860,
+          "y_px": 1346
+        }
+      ]
+    },
+    {
+      "match_id": 164,
+      "session_name": "Day 11",
+      "match_number": 4,
+      "played_at": "2026-11-23T20:02:49.000Z",
+      "map_id": 13,
+      "team_id": 2396,
+      "placement": 10,
+      "kills": 7,
+      "players_landed": 3,
+      "x_norm": 0.5322,
+      "y_norm": 0.3439,
+      "x_px": 2044,
+      "y_px": 1320,
+      "players": [
+        {
+          "player_id": 11287,
+          "pubg_name": "entoz",
+          "x_norm": 0.5311,
+          "y_norm": 0.3421,
+          "x_px": 2040,
+          "y_px": 1314
+        },
+        {
+          "player_id": 11288,
+          "pubg_name": "i-Trap",
+          "x_norm": 0.532,
+          "y_norm": 0.346,
+          "x_px": 2043,
+          "y_px": 1329
+        },
+        {
+          "player_id": 11289,
+          "pubg_name": "CryptHash",
+          "x_norm": 0.5336,
+          "y_norm": 0.3435,
+          "x_px": 2049,
+          "y_px": 1319
+        }
+      ]
+    },
+    {
+      "match_id": 164,
+      "session_name": "Day 11",
+      "match_number": 4,
+      "played_at": "2026-11-23T20:02:49.000Z",
+      "map_id": 13,
+      "team_id": 19,
+      "placement": 11,
+      "kills": 0,
+      "players_landed": 4,
+      "x_norm": 0.6008,
+      "y_norm": 0.802,
+      "x_px": 2307,
+      "y_px": 3080,
+      "players": [
+        {
+          "player_id": 11294,
+          "pubg_name": "LordNyr",
+          "x_norm": 0.615,
+          "y_norm": 0.7732,
+          "x_px": 2362,
+          "y_px": 2969
+        },
+        {
+          "player_id": 11295,
+          "pubg_name": "Donitsit",
+          "x_norm": 0.6103,
+          "y_norm": 0.8249,
+          "x_px": 2344,
+          "y_px": 3167
+        },
+        {
+          "player_id": 11296,
+          "pubg_name": "GYROFIN",
+          "x_norm": 0.635,
+          "y_norm": 0.7894,
+          "x_px": 2438,
+          "y_px": 3031
+        },
+        {
+          "player_id": 11297,
+          "pubg_name": "Johnny-Two-Times",
+          "x_norm": 0.5427,
+          "y_norm": 0.8206,
+          "x_px": 2084,
+          "y_px": 3151
+        }
+      ]
+    },
+    {
+      "match_id": 164,
+      "session_name": "Day 11",
+      "match_number": 4,
+      "played_at": "2026-11-23T20:02:49.000Z",
+      "map_id": 13,
+      "team_id": 306,
+      "placement": 12,
+      "kills": 6,
+      "players_landed": 4,
+      "x_norm": 0.3136,
+      "y_norm": 0.1677,
+      "x_px": 1204,
+      "y_px": 644,
+      "players": [
+        {
+          "player_id": 11283,
+          "pubg_name": "Targaryen73",
+          "x_norm": 0.2971,
+          "y_norm": 0.1481,
+          "x_px": 1141,
+          "y_px": 569
+        },
+        {
+          "player_id": 11284,
+          "pubg_name": "Tiger-Fi",
+          "x_norm": 0.3401,
+          "y_norm": 0.1541,
+          "x_px": 1306,
+          "y_px": 592
+        },
+        {
+          "player_id": 11285,
+          "pubg_name": "osmoo",
+          "x_norm": 0.3198,
+          "y_norm": 0.1865,
+          "x_px": 1228,
+          "y_px": 716
+        },
+        {
+          "player_id": 11286,
+          "pubg_name": "Wirtane",
+          "x_norm": 0.2976,
+          "y_norm": 0.1822,
+          "x_px": 1143,
+          "y_px": 700
+        }
+      ]
+    },
+    {
+      "match_id": 164,
+      "session_name": "Day 11",
+      "match_number": 4,
+      "played_at": "2026-11-23T20:02:49.000Z",
+      "map_id": 13,
+      "team_id": 2345,
+      "placement": 13,
+      "kills": 1,
+      "players_landed": 4,
+      "x_norm": 0.6149,
+      "y_norm": 0.6293,
+      "x_px": 2361,
+      "y_px": 2417,
+      "players": [
+        {
+          "player_id": 11279,
+          "pubg_name": "kesaesa",
+          "x_norm": 0.6015,
+          "y_norm": 0.6763,
+          "x_px": 2310,
+          "y_px": 2597
+        },
+        {
+          "player_id": 11280,
+          "pubg_name": "azgah",
+          "x_norm": 0.6685,
+          "y_norm": 0.6417,
+          "x_px": 2567,
+          "y_px": 2464
+        },
+        {
+          "player_id": 11281,
+          "pubg_name": "JuxuPuxu",
+          "x_norm": 0.5857,
+          "y_norm": 0.6158,
+          "x_px": 2249,
+          "y_px": 2365
+        },
+        {
+          "player_id": 11282,
+          "pubg_name": "RedLine5544",
+          "x_norm": 0.604,
+          "y_norm": 0.5835,
+          "x_px": 2319,
+          "y_px": 2240
+        }
+      ]
+    },
+    {
+      "match_id": 164,
+      "session_name": "Day 11",
+      "match_number": 4,
+      "played_at": "2026-11-23T20:02:49.000Z",
+      "map_id": 13,
+      "team_id": 2394,
+      "placement": 14,
+      "kills": 1,
+      "players_landed": 4,
+      "x_norm": 0.3478,
+      "y_norm": 0.5363,
+      "x_px": 1335,
+      "y_px": 2060,
+      "players": [
+        {
+          "player_id": 11329,
+          "pubg_name": "rippenroppen",
+          "x_norm": 0.3214,
+          "y_norm": 0.5376,
+          "x_px": 1234,
+          "y_px": 2064
+        },
+        {
+          "player_id": 11330,
+          "pubg_name": "garudi",
+          "x_norm": 0.3602,
+          "y_norm": 0.5558,
+          "x_px": 1383,
+          "y_px": 2134
+        },
+        {
+          "player_id": 11331,
+          "pubg_name": "VonHu0h",
+          "x_norm": 0.303,
+          "y_norm": 0.5229,
+          "x_px": 1163,
+          "y_px": 2008
+        },
+        {
+          "player_id": 11332,
+          "pubg_name": "Joorppi",
+          "x_norm": 0.4065,
+          "y_norm": 0.5291,
+          "x_px": 1561,
+          "y_px": 2032
+        }
+      ]
+    },
+    {
+      "match_id": 164,
+      "session_name": "Day 11",
+      "match_number": 4,
+      "played_at": "2026-11-23T20:02:49.000Z",
+      "map_id": 13,
+      "team_id": 2382,
+      "placement": 15,
+      "kills": 3,
+      "players_landed": 4,
+      "x_norm": 0.5525,
+      "y_norm": 0.6725,
+      "x_px": 2122,
+      "y_px": 2582,
+      "players": [
+        {
+          "player_id": 11302,
+          "pubg_name": "Marlemshake",
+          "x_norm": 0.5413,
+          "y_norm": 0.652,
+          "x_px": 2079,
+          "y_px": 2504
+        },
+        {
+          "player_id": 11303,
+          "pubg_name": "perusmaukka",
+          "x_norm": 0.5521,
+          "y_norm": 0.6824,
+          "x_px": 2120,
+          "y_px": 2620
+        },
+        {
+          "player_id": 11304,
+          "pubg_name": "Errno452",
+          "x_norm": 0.565,
+          "y_norm": 0.6698,
+          "x_px": 2170,
+          "y_px": 2572
+        },
+        {
+          "player_id": 11305,
+          "pubg_name": "Keljukossi",
+          "x_norm": 0.5517,
+          "y_norm": 0.6858,
+          "x_px": 2118,
+          "y_px": 2633
+        }
+      ]
+    },
+    {
+      "match_id": 164,
+      "session_name": "Day 11",
+      "match_number": 4,
+      "played_at": "2026-11-23T20:02:49.000Z",
+      "map_id": 13,
+      "team_id": 2377,
+      "placement": 16,
+      "kills": 0,
+      "players_landed": 4,
+      "x_norm": 0.4508,
+      "y_norm": 0.5279,
+      "x_px": 1731,
+      "y_px": 2027,
+      "players": [
+        {
+          "player_id": 11290,
+          "pubg_name": "6pak",
+          "x_norm": 0.4608,
+          "y_norm": 0.5349,
+          "x_px": 1769,
+          "y_px": 2054
+        },
+        {
+          "player_id": 11291,
+          "pubg_name": "Perat0r",
+          "x_norm": 0.4492,
+          "y_norm": 0.5388,
+          "x_px": 1725,
+          "y_px": 2069
+        },
+        {
+          "player_id": 11292,
+          "pubg_name": "Blooffi",
+          "x_norm": 0.4425,
+          "y_norm": 0.5178,
+          "x_px": 1699,
+          "y_px": 1988
+        },
+        {
+          "player_id": 11293,
+          "pubg_name": "Raaski_",
+          "x_norm": 0.4506,
+          "y_norm": 0.5201,
+          "x_px": 1730,
+          "y_px": 1997
+        }
+      ]
+    },
+    {
+      "match_id": 164,
+      "session_name": "Day 11",
+      "match_number": 4,
+      "played_at": "2026-11-23T20:02:49.000Z",
+      "map_id": 13,
+      "team_id": 749,
+      "placement": 17,
+      "kills": 0,
+      "players_landed": 4,
+      "x_norm": 0.2375,
+      "y_norm": 0.5023,
+      "x_px": 912,
+      "y_px": 1929,
+      "players": [
+        {
+          "player_id": 11271,
+          "pubg_name": "Ortixeri",
+          "x_norm": 0.2393,
+          "y_norm": 0.5047,
+          "x_px": 919,
+          "y_px": 1938
+        },
+        {
+          "player_id": 11272,
+          "pubg_name": "KEKSTADT",
+          "x_norm": 0.2273,
+          "y_norm": 0.503,
+          "x_px": 873,
+          "y_px": 1932
+        },
+        {
+          "player_id": 11273,
+          "pubg_name": "Takajeejee",
+          "x_norm": 0.227,
+          "y_norm": 0.5004,
+          "x_px": 872,
+          "y_px": 1922
+        },
+        {
+          "player_id": 11274,
+          "pubg_name": "M4rjis",
+          "x_norm": 0.2565,
+          "y_norm": 0.5012,
+          "x_px": 985,
+          "y_px": 1925
+        }
+      ]
+    },
+    {
+      "match_id": 164,
+      "session_name": "Day 11",
+      "match_number": 4,
+      "played_at": "2026-11-23T20:02:49.000Z",
+      "map_id": 13,
+      "team_id": 2384,
+      "placement": 18,
+      "kills": 1,
+      "players_landed": 4,
+      "x_norm": 0.3825,
+      "y_norm": 0.4371,
+      "x_px": 1469,
+      "y_px": 1678,
+      "players": [
+        {
+          "player_id": 11306,
+          "pubg_name": "InsaneAsylum",
+          "x_norm": 0.3879,
+          "y_norm": 0.4433,
+          "x_px": 1489,
+          "y_px": 1702
+        },
+        {
+          "player_id": 11307,
+          "pubg_name": "salampah",
+          "x_norm": 0.3543,
+          "y_norm": 0.4578,
+          "x_px": 1361,
+          "y_px": 1758
+        },
+        {
+          "player_id": 11308,
+          "pubg_name": "bob_hans",
+          "x_norm": 0.3905,
+          "y_norm": 0.419,
+          "x_px": 1500,
+          "y_px": 1609
+        },
+        {
+          "player_id": 11309,
+          "pubg_name": "ch33ts",
+          "x_norm": 0.3974,
+          "y_norm": 0.4282,
+          "x_px": 1526,
+          "y_px": 1644
         }
       ]
     }
